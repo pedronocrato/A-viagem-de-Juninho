@@ -1,0 +1,10 @@
+.godot/
+.import/
+export.cfg
+export_credentials.cfg
+*.translation
+build/
+*.exe
+*.pck
+.DS_Store
+Thumbs.db
