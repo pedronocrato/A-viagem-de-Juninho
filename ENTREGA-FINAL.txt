@@ -1,0 +1,40 @@
+A VIAGEM DE JUNINHO — JOGO COMPLETO — 30/11/2026
+
+COMO ABRIR
+Importe project.godot no Godot 4.6.1. Aperte F5 para começar pelo menu.
+Para testar apenas o bloco J: abra ChegadaJ.tscn e aperte F6. Esse teste direto não terá os coletáveis dos outros blocos para platina.
+WASD/setas: mover. Mouse: câmera. Espaço: pular/avançar diálogo. E: conversar. Esc: soltar mouse. Clique: capturar mouse. R: recarregar a fase atual (não apaga as mortes da viagem).
+
+ETAPAS 9 E 10
+38: cinco códigos IF, FOR, WHILE, ELSE, RETURN com ícone e contador 0/5–5/5.
+39: segurança em patrulha por grafo/BFS na praça de servidores. Visão, perseguição, perda de rastro; sem saltos.
+10: placa e apresentação de Computação, identidade em azul e verde neon.
+40: travessia própria do J com cinco saltos verificados na física real.
+41: cristal de checkpoint mostra CHECKPOINT ATIVO.
+42: terceira morte acumulada em qualquer bloco reinicia toda a viagem no K.
+21: última corrida com 12 segundos e segundo segurança, até a sala; expirar o tempo conta morte e retorna ao checkpoint (ou reinicia a viagem na terceira).
+22: chegada à sala por gatilho físico, seguida de arte inédita em anime.
+11: Juninho sentado na primeira aula. Professor explica IF e ELSE com exemplo. Arte inédita no estilo das transições.
+12: conclusão com resumo por bloco, total de 20 itens e platina exclusiva para 20/20. Botões Rejogar, Menu e Sair.
+
+REGRAS FINAIS
+Quedas e capturas contam no mesmo contador global. Checkpoints e trocas de bloco não zeram as mortes. Na terceira morte: volta ao K, zera contador, coletas, conversas e portões.
+Primeira e segunda mortes preservam os coletáveis e voltam ao checkpoint/entrada.
+K: diplomas. T: roupas. C: plantas arquitetônicas. J: códigos. Cinco por bloco, vinte na viagem.
+K, T e C mantêm os requisitos de três coletáveis e conversa para sair. Cinco por bloco são necessários para a platina. J permite chegar à sala sem todos os códigos.
+Recarregar uma fase não duplica os coletáveis já registrados. A terceira morte e Jogar novamente zeram a coleção; a coleção não é salva após fechar o aplicativo.
+K conserva a introdução terrestre; T usa plataformas; C usa corredores terrestres e paredes de fuga; J combina servidores, saltos e corrida final.
+As transições K → T → C → J e o Juninho detalhado permanecem.
+
+VALIDAÇÃO
+Teste de integração percorreu todas as transições K–T–C–J e o final, verificando vinte coletas, platina, conclusão sem platina e reset completo.
+Saltos do J testados com movimento e física reais. Corrida final testada com comando de movimento até a sala, sem morte.
+Contador global verificado com morte no K, queda real no T e captura no C; terceira morte no J também zerou progresso.
+Telas de chegada, primeira aula e resumo inspecionadas em capturas do Godot.
+Otimizações: agrupamento de peças estáticas do Juninho preservando pivôs animados; menos polígonos na vegetação; luz direcional e ambiente, postes emissivos; modo Compatibility.
+Desempenho: medição amostral, janela 1152x648, Intel UHD, aproximadamente K 52, T 53, C 49, J 47 FPS; final 59 FPS. Não foi comprovado 60 FPS constante. Máquina, resolução e carga de trabalho influenciam. Esse critério do card permanece uma limitação.
+O encerramento abrupto dos testes pode emitir aviso ObjectDB de objetos pendentes com temporizadores. Não foram detectados erros de script nos testes finais.
+
+PARA EXPLICAR AO PROFESSOR
+O jogo tem quatro blocos com desafios distintos, IA de perseguição usando busca em largura, checkpoints, mortes globais, vinte coletáveis com prevenção de duplicação, transições narrativas em anime e final educativo sobre IF. A conquista de platina verifica todos os itens da mesma viagem.
+As duas artes finais foram geradas a partir da referência visual das transições e integradas como recursos locais do projeto.
